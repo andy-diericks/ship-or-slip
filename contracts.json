@@ -1,5 +1,5 @@
 {
-  "generated": "2027-01-01T13:39:19.664Z",
+  "generated": "2027-01-02T12:13:28.371Z",
   "summary": {
     "versions": 0,
     "operations": 0,
@@ -12,6 +12,6 @@
   "changes": [],
   "findings": [],
   "warnings": [
-    "docs repo unavailable: Command failed: git clone --quiet --filter=tree:0 --depth 1 --no-checkout https://github.com/MicrosoftDocs/azure-ai-docs.git /tmp/sos-contracts-P7lczF/docs\nfatal: could not read Username for 'https://github.com': No such device or address\n"
+    "docs repo unavailable: Command failed: git clone --quiet --filter=tree:0 --depth 1 --no-checkout https://github.com/MicrosoftDocs/azure-ai-docs.git /tmp/sos-contracts-5yLjx3/docs\nfatal: could not read Username for 'https://github.com': No such device or address\n"
   ]
 }
